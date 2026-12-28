@@ -1,4 +1,8 @@
-<h1 align="center">🎬 VideoLingua Kids</h1>
+<p align="center">
+  <img src="assets/branding/cover.webp" width="840" alt="VideoLingua Kids — project cover artwork">
+</p>
+
+<h1 align="center"><img src="assets/branding/logo.svg" width="44" alt=""> VideoLingua Kids</h1>
 <p align="center"><b>Video-based English learning prototype</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/React-FFB6D9?style=for-the-badge&logo=react&logoColor=8B315E" alt="React">
